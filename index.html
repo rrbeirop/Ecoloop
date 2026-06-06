@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECOLOOP — Plataforma ESG Corporativa</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet">
+  </head>
+  <body>
+
+    <!-- ═══════════════════════════════════════════ NAVBAR ═══ -->
+    <nav id="navbar" class="navbar">
+      <div class="nav-inner">
+        <div class="nav-logo">
+          <img src="ecoloop_original_sem_fundo.svg"
+            alt="ECOLOOP"
+            style="height:150px;width:auto;">
+          <div class="logo-pulse"></div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active"
+              data-section="home">Home</a></li>
+          <li><a href="#ecoloop" class="nav-link"
+              data-section="ecoloop">EcoLoop</a></li>
+          <li><a href="#esg" class="nav-link" data-section="esg">ESG</a></li>
+          <li><a href="#mapa" class="nav-link" data-section="mapa">Mapa</a></li>
+          <li><a href="#dashboard" class="nav-link"
+              data-section="dashboard">Dashboard</a></li>
+          <li><a href="#empresas" class="nav-link"
+              data-section="empresas">Empresas</a></li>
+          <li><a href="#cooperativas" class="nav-link"
+              data-section="cooperativas">Cooperativas</a></li>
+          <li><a href="#academia" class="nav-link"
+              data-section="academia">Academia</a></li>
+          <li><a href="#app" class="nav-link" data-section="app">App</a></li>
+          <li><a href="#contato" class="nav-link"
+              data-section="contato">Contato</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="btn-login" id="btnLogin">Entrar</button>
+          <button class="btn-register" id="btnRegister">Cadastrar</button>
+        </div>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════ HOME ═══ -->
+    <section id="home" class="section section-home">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Plataforma ESG Ativa — 2024
+          </div>
+          <h1 class="hero-title">
+            Transformando resíduos em
+            <span class="highlight-green">impacto,</span>
+            educação e
+            <span class="highlight-blue">valor ESG.</span>
+          </h1>
+          <p class="hero-sub">
+            Uma plataforma que conecta comunidade, escolas, empresas e
+            cooperativas
+            através da reciclagem inteligente e dados ESG em tempo real.
+          </p>
+          <div class="hero-btns">
+            <button class="btn-primary"
+              onclick="scrollToSection('ecoloop')">Conheça o EcoLoop</button>
+            <button class="btn-outline"
+              onclick="scrollToSection('dashboard')">Ver Indicadores</button>
+          </div>
+          <div class="hero-stats-mini">
+            <div class="stat-mini"><span class="stat-mini-val"
+                data-target="2580">0</span><span>kg Reciclados</span></div>
+            <div class="stat-mini-div"></div>
+            <div class="stat-mini"><span class="stat-mini-val"
+                data-target="5400">0</span><span>kg CO₂ evitado</span></div>
+            <div class="stat-mini-div"></div>
+            <div class="stat-mini"><span class="stat-mini-val"
+                data-target="3200">0</span><span>Usuários</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="city-container">
+            <svg class="city-svg" viewBox="0 0 500 500"
+              xmlns="http://www.w3.org/2000/svg">
+              <!-- City grid lines -->
+              <defs>
+                <radialgradient id="cityGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#39FF88" stop-opacity="0.15" />
+                  <stop offset="100%" stop-color="#050B14" stop-opacity="0" />
+                </radialgradient>
+                <filter id="glow">
+                  <fegaussianblur stdDeviation="3" result="coloredBlur" />
+                  <femerge><femergenode in="coloredBlur" /><femergenode
+                      in="SourceGraphic" /></femerge>
+                </filter>
+              </defs>
+              <circle cx="250" cy="250" r="240" fill="url(#cityGlow)" />
+              <!-- Grid -->
+              <g stroke="#13263F" stroke-width="0.5" opacity="0.6">
+                <line x1="50" y1="150" x2="450" y2="150" />
+                <line x1="50" y1="200" x2="450" y2="200" />
+                <line x1="50" y1="250" x2="450" y2="250" />
+                <line x1="50" y1="300" x2="450" y2="300" />
+                <line x1="50" y1="350" x2="450" y2="350" />
+                <line x1="100" y1="50" x2="100" y2="450" />
+                <line x1="170" y1="50" x2="170" y2="450" />
+                <line x1="250" y1="50" x2="250" y2="450" />
+                <line x1="330" y1="50" x2="330" y2="450" />
+                <line x1="400" y1="50" x2="400" y2="450" />
+              </g>
+              <!-- Buildings -->
+              <g fill="#0B1624" stroke="#13263F" stroke-width="1">
+                <rect x="110" y="180" width="40" height="70" />
+                <rect x="160" y="160" width="30" height="90" />
+                <rect x="200" y="170" width="50" height="80" />
+                <rect x="270" y="155" width="45" height="95" />
+                <rect x="325" y="175" width="35" height="75" />
+                <rect x="370" y="165" width="40" height="85" />
+              </g>
+              <!-- Building windows (green glow) -->
+              <g fill="#39FF88" opacity="0.7" filter="url(#glow)">
+                <rect x="115" y="185" width="6" height="4" />
+                <rect x="125" y="185" width="6" height="4" />
+                <rect x="115" y="195" width="6" height="4" />
+                <rect x="165" y="168" width="5" height="4" />
+                <rect x="175" y="168" width="5" height="4" />
+                <rect x="165" y="178" width="5" height="4" />
+                <rect x="205" y="175" width="7" height="5" />
+                <rect x="218" y="175" width="7" height="5" />
+                <rect x="230" y="175" width="7" height="5" />
+                <rect x="275" y="162" width="7" height="5" />
+                <rect x="290" y="162" width="7" height="5" />
+              </g>
+              <!-- Connection lines -->
+              <g stroke="#39FF88" stroke-width="1.5" opacity="0.5"
+                stroke-dasharray="4,3">
+                <line x1="250" y1="250" x2="130" y2="200" class="anim-dash" />
+                <line x1="250" y1="250" x2="180" y2="320" class="anim-dash" />
+                <line x1="250" y1="250" x2="370" y2="210" class="anim-dash" />
+                <line x1="250" y1="250" x2="340" y2="330" class="anim-dash" />
+                <line x1="250" y1="250" x2="150" y2="350" class="anim-dash" />
+              </g>
+              <!-- Nodes -->
+              <g filter="url(#glow)">
+                <circle cx="250" cy="250" r="12" fill="#39FF88" opacity="0.9" />
+                <circle cx="250" cy="250" r="20" fill="none" stroke="#39FF88"
+                  stroke-width="1" opacity="0.5" class="pulse-ring" />
+                <circle cx="250" cy="250" r="28" fill="none" stroke="#39FF88"
+                  stroke-width="0.5" opacity="0.3" class="pulse-ring-2" />
+                <circle cx="130" cy="200" r="6" fill="#36A2FF" />
+                <circle cx="180" cy="320" r="6" fill="#36A2FF" />
+                <circle cx="370" cy="210" r="6" fill="#39FF88" />
+                <circle cx="340" cy="330" r="5" fill="#39FF88" />
+                <circle cx="150" cy="350" r="5" fill="#36A2FF" />
+              </g>
+              <!-- EcoLoop center label -->
+              <text x="250" y="285" text-anchor="middle" fill="#39FF88"
+                font-size="10" font-family="Space Mono"
+                opacity="0.9">ECOLOOP</text>
+              <!-- Data flow particles -->
+              <circle cx="0" cy="0" r="2.5" fill="#39FF88" opacity="0.9"
+                class="particle-1" />
+              <circle cx="0" cy="0" r="2.5" fill="#36A2FF" opacity="0.9"
+                class="particle-2" />
+              <circle cx="0" cy="0" r="2.5" fill="#39FF88" opacity="0.9"
+                class="particle-3" />
+            </svg>
+            <div class="city-label top-left">
+              <span class="cl-dot green"></span>Escolas conectadas
+            </div>
+            <div class="city-label top-right">
+              <span class="cl-dot blue"></span>Coletores IoT
+            </div>
+            <div class="city-label bottom-left">
+              <span class="cl-dot blue"></span>Cooperativas
+            </div>
+            <div class="city-label bottom-right">
+              <span class="cl-dot green"></span>Empresas ESG
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indicators Row -->
+      <div class="indicators-row">
+        <div class="ind-card">
+          <div class="ind-icon">♻</div>
+          <div class="ind-val counter" data-target="2580">0</div>
+          <div class="ind-unit">kg</div>
+          <div class="ind-label">Reciclados</div>
+        </div>
+        <div class="ind-card">
+          <div class="ind-icon">🌿</div>
+          <div class="ind-val counter" data-target="5400">0</div>
+          <div class="ind-unit">kg</div>
+          <div class="ind-label">CO₂ evitado</div>
+        </div>
+        <div class="ind-card">
+          <div class="ind-icon">🏫</div>
+          <div class="ind-val counter" data-target="12">0</div>
+          <div class="ind-unit"></div>
+          <div class="ind-label">Escolas conectadas</div>
+        </div>
+        <div class="ind-card">
+          <div class="ind-icon">👥</div>
+          <div class="ind-val counter" data-target="3200">0</div>
+          <div class="ind-unit"></div>
+          <div class="ind-label">Usuários ativos</div>
+        </div>
+        <div class="ind-card">
+          <div class="ind-icon">🏢</div>
+          <div class="ind-val counter" data-target="18">0</div>
+          <div class="ind-unit"></div>
+          <div class="ind-label">Empresas parceiras</div>
+        </div>
+        <div class="ind-card">
+          <div class="ind-icon">🤝</div>
+          <div class="ind-val counter" data-target="5">0</div>
+          <div class="ind-unit"></div>
+          <div class="ind-label">Cooperativas atendidas</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ COMO FUNCIONA ═══ -->
+    <section id="ecoloop" class="section section-how">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">SISTEMA ECOLOOP</div>
+          <h2 class="section-title">Como Funciona</h2>
+          <p class="section-sub">Do descarte ao impacto ambiental — um
+            ecossistema inteligente e rastreável.</p>
+        </div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-num">01</div>
+            <div class="step-icon-wrap"><span class="step-icon">🗑️</span></div>
+            <div class="step-title">Descarte Realizado</div>
+            <div class="step-desc">Você descarta seu reciclável em um EcoPonto
+              ou Coletor Inteligente na sua região.</div>
+          </div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">
+            <div class="step-num">02</div>
+            <div class="step-icon-wrap"><span class="step-icon">📡</span></div>
+            <div class="step-title">Coleta Inteligente</div>
+            <div class="step-desc">O coletor pesa e registra o material
+              automaticamente via IoT em tempo real.</div>
+          </div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">
+            <div class="step-num">03</div>
+            <div class="step-icon-wrap"><span class="step-icon">🪙</span></div>
+            <div class="step-title">Geração de EcoCoins</div>
+            <div class="step-desc">Você acumula EcoCoins pelo descarte correto e
+              pode trocar por recompensas.</div>
+          </div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">
+            <div class="step-num">04</div>
+            <div class="step-icon-wrap"><span class="step-icon">📊</span></div>
+            <div class="step-title">Registro ESG</div>
+            <div class="step-desc">Os dados são registrados automaticamente nos
+              relatórios ESG de empresas parceiras.</div>
+          </div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">
+            <div class="step-num">05</div>
+            <div class="step-icon-wrap"><span class="step-icon">🚛</span></div>
+            <div class="step-title">Envio a Cooperativas</div>
+            <div class="step-desc">O material é encaminhado às cooperativas
+              parceiras, gerando renda e inclusão social.</div>
+          </div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">
+            <div class="step-num">06</div>
+            <div class="step-icon-wrap"><span class="step-icon">🌱</span></div>
+            <div class="step-title">Impacto Ambiental</div>
+            <div class="step-desc">CO₂ é contabilizado, relatório ESG gerado e
+              impacto positivo registrado na plataforma.</div>
+          </div>
+        </div>
+        <div class="flow-bottom-banner">
+          <span>🌿</span>
+          <span>Juntos construindo cidades mais
+            <strong>sustentáveis.</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ ESG ═══ -->
+    <section id="esg" class="section section-esg">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">MÓDULO ESG</div>
+          <h2 class="section-title">ESG na Prática</h2>
+          <p class="section-sub">Dados reais transformados em indicadores
+            ambientais, sociais e de governança.</p>
+        </div>
+        <div class="esg-grid">
+          <!-- Environmental -->
+          <div class="esg-card esg-env">
+            <div class="esg-card-header">
+              <div class="esg-letter">E</div>
+              <div>
+                <div class="esg-label">Environmental</div>
+                <div class="esg-sublabel">Ambiental</div>
+              </div>
+              <div class="esg-icon">🌿</div>
+            </div>
+            <div class="esg-kpis">
+              <div class="esg-kpi">
+                <span class="kpi-label">Material coletado</span>
+                <div class="kpi-bar"><div class="kpi-fill green"
+                    style="width:82%"></div></div>
+                <span class="kpi-val">82%</span>
+              </div>
+              <div class="esg-kpi">
+                <span class="kpi-label">Redução de carbono</span>
+                <div class="kpi-bar"><div class="kpi-fill green"
+                    style="width:67%"></div></div>
+                <span class="kpi-val">67%</span>
+              </div>
+              <div class="esg-kpi">
+                <span class="kpi-label">Desvio de aterros</span>
+                <div class="kpi-bar"><div class="kpi-fill green"
+                    style="width:91%"></div></div>
+                <span class="kpi-val">91%</span>
+              </div>
+              <div class="esg-kpi">
+                <span class="kpi-label">Economia circular</span>
+                <div class="kpi-bar"><div class="kpi-fill green"
+                    style="width:54%"></div></div>
+                <span class="kpi-val">54%</span>
+              </div>
+            </div>
+            <ul class="esg-list">
+              <li>Reciclagem de múltiplos materiais</li>
+              <li>Rastreabilidade de resíduos</li>
+              <li>Redução de emissões de carbono</li>
+              <li>Menos resíduos em aterros</li>
+              <li>Promoção da economia circular</li>
+            </ul>
+          </div>
+          <!-- Social -->
+          <div class="esg-card esg-soc">
+            <div class="esg-card-header">
+              <div class="esg-letter blue">S</div>
+              <div>
+                <div class="esg-label">Social</div>
+                <div class="esg-sublabel">Impacto Social</div>
+              </div>
+              <div class="esg-icon">👥</div>
+            </div>
+            <div class="esg-kpis">
+              <div class="esg-kpi">
+                <span class="kpi-label">Educação ambiental</span>
+                <div class="kpi-bar"><div class="kpi-fill blue"
+                    style="width:88%"></div></div>
+                <span class="kpi-val">88%</span>
+              </div>
+              <div class="esg-kpi">
+                <span class="kpi-label">Inclusão social</span>
+                <div class="kpi-bar"><div class="kpi-fill blue"
+                    style="width:73%"></div></div>
+                <span class="kpi-val">73%</span>
+              </div>
+              <div class="esg-kpi">
+                <span class="kpi-label">Geração de renda</span>
+                <div class="kpi-bar"><div class="kpi-fill blue"
+                    style="width:61%"></div></div>
+                <span class="kpi-val">61%</span>
+              </div>
+              <div class="esg-kpi">
+                <span class="kpi-label">Engajamento comunidade</span>
+                <div class="kpi-bar"><div class="kpi-fill blue"
+                    style="width:79%"></div></div>
+                <span class="kpi-val">79%</span>
+              </div>
+            </div>
+            <ul class="esg-list">
+              <li>Educação ambiental em escolas</li>
+              <li>Inclusão de catadores</li>
+              <li>Geração de renda para cooperativas</li>
+              <li>Comunidade engajada</li>
+              <li>Capacitação profissional</li>
+            </ul>
+          </div>
+          <!-- Governance -->
+          <div class="esg-card esg-gov">
+            <div class="esg-card-header">
+              <div class="esg-letter purple">G</div>
+              <div>
+                <div class="esg-label">Governance</div>
+                <div class="esg-sublabel">Governança</div>
+              </div>
+              <div class="esg-icon">⚖️</div>
+            </div>
+            <div class="esg-kpis">
+              <div class="esg-kpi">
+                <span class="kpi-label">Transparência</span>
+                <div class="kpi-bar"><div class="kpi-fill purple"
+                    style="width:95%"></div></div>
+                <span class="kpi-val">95%</span>
+              </div>
+              <div class="esg-kpi">
+                <span class="kpi-label">Relatórios auditáveis</span>
+                <div class="kpi-bar"><div class="kpi-fill purple"
+                    style="width:100%"></div></div>
+                <span class="kpi-val">100%</span>
+              </div>
+              <div class="esg-kpi">
+                <span class="kpi-label">Conformidade legal</span>
+                <div class="kpi-bar"><div class="kpi-fill purple"
+                    style="width:88%"></div></div>
+                <span class="kpi-val">88%</span>
+              </div>
+              <div class="esg-kpi">
+                <span class="kpi-label">Rastreabilidade</span>
+                <div class="kpi-bar"><div class="kpi-fill purple"
+                    style="width:93%"></div></div>
+                <span class="kpi-val">93%</span>
+              </div>
+            </div>
+            <ul class="esg-list">
+              <li>Transparência total de dados</li>
+              <li>Relatórios completos auditáveis</li>
+              <li>Rastreabilidade de cada kg</li>
+              <li>Conformidade com legislação</li>
+              <li>Governança ética corporativa</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ MAPA ═══ -->
+    <section id="mapa" class="section section-map">
+      <div class="map-layout">
+        <div class="map-sidebar">
+          <div class="map-sidebar-header">
+            <div class="section-badge">MAPA ECOLOOP</div>
+            <h2 class="section-title sm">Rede de Coleta</h2>
+            <p class="section-sub sm">Conectando pontos de coleta, escolas,
+              cooperativas e empresas.</p>
+          </div>
+          <div class="map-legend">
+            <div class="legend-item"><span
+                class="legend-dot green"></span>Escolas</div>
+            <div class="legend-item"><span
+                class="legend-dot blue"></span>Coletores Inteligentes</div>
+            <div class="legend-item"><span
+                class="legend-dot yellow"></span>Cooperativas</div>
+            <div class="legend-item"><span
+                class="legend-dot pink"></span>Empresas Parceiras</div>
+          </div>
+          <div class="map-filters">
+            <button class="map-filter active" data-filter="all">Todos</button>
+            <button class="map-filter" data-filter="escola">Escolas</button>
+            <button class="map-filter" data-filter="coletor">Coletores</button>
+            <button class="map-filter"
+              data-filter="cooperativa">Cooperativas</button>
+            <button class="map-filter" data-filter="empresa">Empresas</button>
+          </div>
+        </div>
+        <div class="map-area">
+          <img src="ecoMap.svg" alt>
+            <defs>
+              <radialgradient id="mapBg" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#0B1624" />
+                <stop offset="100%" stop-color="#050B14" />
+              </radialgradient>
+              <filter id="nodeGlow">
+                <fegaussianblur stdDeviation="3" result="coloredBlur" />
+                <femerge><femergenode in="coloredBlur" /><femergenode
+                    in="SourceGraphic" /></femerge>
+              </filter>
+              <filter id="lineGlow">
+                <fegaussianblur stdDeviation="2" result="coloredBlur" />
+                <femerge><femergenode in="coloredBlur" /><femergenode
+                    in="SourceGraphic" /></femerge>
+              </filter>
+            </defs>
+            <rect width="800" height="500" fill="url(#mapBg)" />
+            <!-- Street grid -->
+            <g stroke="#13263F" stroke-width="0.8" opacity="0.5">
+              <line x1="0" y1="100" x2="800" y2="120" />
+              <line x1="0" y1="180" x2="800" y2="200" />
+              <line x1="0" y1="260" x2="800" y2="275" />
+              <line x1="0" y1="340" x2="800" y2="355" />
+              <line x1="0" y1="420" x2="800" y2="430" />
+              <line x1="80" y1="0" x2="60" y2="500" />
+              <line x1="180" y1="0" x2="165" y2="500" />
+              <line x1="290" y1="0" x2="280" y2="500" />
+              <line x1="400" y1="0" x2="395" y2="500" />
+              <line x1="510" y1="0" x2="510" y2="500" />
+              <line x1="620" y1="0" x2="625" y2="500" />
+              <line x1="720" y1="0" x2="730" y2="500" />
+            </g>
+            <!-- Connection lines between nodes -->
+            <g id="mapLines" filter="url(#lineGlow)"></g>
+            <!-- Map nodes rendered by JS -->
+            <g id="mapNodes"></g>
+          </svg>
+          <!-- Info Panel -->
+          <div class="map-info-panel" id="mapInfoPanel">
+            <button class="map-panel-close" id="mapPanelClose">✕</button>
+            <div class="map-panel-type" id="panelType">ESCOLA</div>
+            <h3 class="map-panel-name" id="panelName">Escola José Antônio
+              P.</h3>
+            <div class="map-panel-grid">
+              <div class="panel-item"><span
+                  class="pi-label">Responsável</span><span class="pi-val"
+                  id="panelResp">—</span></div>
+              <div class="panel-item"><span
+                  class="pi-label">Endereço</span><span class="pi-val"
+                  id="panelAddr">—</span></div>
+              <div class="panel-item"><span class="pi-label">Material
+                  coletado</span><span class="pi-val green"
+                  id="panelMat">—</span></div>
+              <div class="panel-item"><span class="pi-label">CO₂
+                  evitado</span><span class="pi-val green"
+                  id="panelCo2">—</span></div>
+              <div class="panel-item"><span class="pi-label">Usuários
+                  ativos</span><span class="pi-val"
+                  id="panelUsers">—</span></div>
+              <div class="panel-item"><span class="pi-label">Impacto
+                  ESG</span><span class="pi-val blue"
+                  id="panelEsg">—</span></div>
+              <div class="panel-item"><span class="pi-label">Última
+                  atualização</span><span class="pi-val"
+                  id="panelUpdate">—</span></div>
+            </div>
+            <button class="btn-primary sm"
+              onclick="scrollToSection('dashboard')">Ver Dashboard</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ DASHBOARD ═══ -->
+    <section id="dashboard" class="section section-dashboard">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">DASHBOARD ESG</div>
+          <h2 class="section-title">Centro de Operações</h2>
+          <p class="section-sub">Indicadores em tempo real da plataforma
+            ECOLOOP.</p>
+        </div>
+        <div class="dash-kpi-row">
+          <div class="dash-kpi-card">
+            <div class="dkc-icon green">📦</div>
+            <div class="dkc-val" id="dkMaterial">2.580 kg</div>
+            <div class="dkc-label">Material Coletado</div>
+            <div class="dkc-trend up">↑ 12% este mês</div>
+          </div>
+          <div class="dash-kpi-card">
+            <div class="dkc-icon green">🌿</div>
+            <div class="dkc-val" id="dkCo2">5.400 kg</div>
+            <div class="dkc-label">CO₂ Evitado</div>
+            <div class="dkc-trend up">↑ 8% este mês</div>
+          </div>
+          <div class="dash-kpi-card">
+            <div class="dkc-icon blue">👥</div>
+            <div class="dkc-val" id="dkUsers">3.200</div>
+            <div class="dkc-label">Participação Usuários</div>
+            <div class="dkc-trend up">↑ 23% este mês</div>
+          </div>
+          <div class="dash-kpi-card">
+            <div class="dkc-icon blue">🏫</div>
+            <div class="dkc-val" id="dkSchools">12</div>
+            <div class="dkc-label">Escolas Ativas</div>
+            <div class="dkc-trend up">↑ 2 novas</div>
+          </div>
+        </div>
+        <div class="dash-charts-grid">
+          <div class="chart-card wide">
+            <div class="chart-header">
+              <h4>Material Coletado — Últimos 6 Meses</h4>
+              <span class="chart-badge">kg/mês</span>
+            </div>
+            <canvas id="chartLine" height="180"></canvas>
+          </div>
+          <div class="chart-card">
+            <div class="chart-header">
+              <h4>Ranking de Escolas</h4>
+              <span class="chart-badge">Top 5</span>
+            </div>
+            <canvas id="chartBar" height="200"></canvas>
+          </div>
+          <div class="chart-card">
+            <div class="chart-header">
+              <h4>Participação dos Usuários</h4>
+              <span class="chart-badge">Status</span>
+            </div>
+            <canvas id="chartPie" height="200"></canvas>
+          </div>
+          <div class="chart-card wide">
+            <div class="chart-header">
+              <h4>Crescimento da Plataforma</h4>
+              <span class="chart-badge">Acumulado</span>
+            </div>
+            <canvas id="chartGrowth" height="180"></canvas>
+          </div>
+        </div>
+        <div class="dash-footer-row">
+          <div class="dash-footer-tag"><span>🔍</span>Dados transparentes</div>
+          <div class="dash-footer-tag"><span>📊</span>Impacto real</div>
+          <div class="dash-footer-tag"><span>🌿</span>Futuro sustentável</div>
+          <div class="dash-footer-tag"><span>🤝</span>Comunidade conectada</div>
+          <button class="btn-outline" id="btnExportEsg">⬇ Relatório ESG
+            PDF</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ EMPRESAS ═══ -->
+    <section id="empresas" class="section section-empresas">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">MÓDULO CORPORATIVO</div>
+          <h2 class="section-title">Para Empresas</h2>
+          <p class="section-sub">Sua empresa pode gerar impacto ESG mensurável e
+            comprovar responsabilidade ambiental.</p>
+        </div>
+        <div class="empresa-grid">
+          <div class="empresa-benefits">
+            <div class="benefit-item">
+              <div class="benefit-icon">📋</div>
+              <div>
+                <div class="benefit-title">Relatórios ESG Completos</div>
+                <div class="benefit-desc">Relatórios auditáveis e padronizados
+                  para apresentar a investidores e parceiros.</div>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon">📣</div>
+              <div>
+                <div class="benefit-title">Marketing Verde e Reputação</div>
+                <div class="benefit-desc">Visibilidade da sua marca como empresa
+                  comprometida com o meio ambiente.</div>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon">🌍</div>
+              <div>
+                <div class="benefit-title">Impacto Social na Comunidade</div>
+                <div class="benefit-desc">Apoio a cooperativas e escolas locais
+                  com dados rastreáveis de impacto.</div>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon">🏆</div>
+              <div>
+                <div class="benefit-title">Cumprimento de Metas ESG</div>
+                <div class="benefit-desc">Dashboard dedicado com metas e
+                  indicadores mensais do seu programa.</div>
+              </div>
+            </div>
+            <button class="btn-primary" id="btnEmpresaParceira">Quero ser
+              parceiro</button>
+          </div>
+          <div class="empresa-partners">
+            <div class="partners-header">Empresas Parceiras</div>
+            <div class="partners-list" id="empresasList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ COOPERATIVAS ═══ -->
+    <section id="cooperativas" class="section section-coop">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">MÓDULO COOPERATIVAS</div>
+          <h2 class="section-title">Para Cooperativas</h2>
+          <p class="section-sub">Mais resíduos, mais renda, mais eficiência.
+            Cresça com o EcoLoop.</p>
+        </div>
+        <div class="coop-grid">
+          <div class="coop-benefits">
+            <div class="coop-benefit">
+              <span class="coop-benefit-num">01</span>
+              <div>
+                <div class="coop-benefit-title">Maior volume de coleta</div>
+                <div class="coop-benefit-desc">Acesso a mais pontos de descarte
+                  e escolas parceiras na sua região.</div>
+              </div>
+            </div>
+            <div class="coop-benefit">
+              <span class="coop-benefit-num">02</span>
+              <div>
+                <div class="coop-benefit-title">Novas oportunidades</div>
+                <div class="coop-benefit-desc">Conexão direta com empresas e
+                  escolas interessadas no seu serviço.</div>
+              </div>
+            </div>
+            <div class="coop-benefit">
+              <span class="coop-benefit-num">03</span>
+              <div>
+                <div class="coop-benefit-title">Geração de renda</div>
+                <div class="coop-benefit-desc">Rastreabilidade do material gera
+                  mais valor e facilita negociações.</div>
+              </div>
+            </div>
+            <div class="coop-benefit">
+              <span class="coop-benefit-num">04</span>
+              <div>
+                <div class="coop-benefit-title">Inclusão social</div>
+                <div class="coop-benefit-desc">Crescimento sustentável com apoio
+                  institucional e tecnológico.</div>
+              </div>
+            </div>
+            <button class="btn-green" id="btnCoopParceira">Quero ser cooperativa
+              parceira</button>
+          </div>
+          <div class="coop-stats">
+            <div class="coop-stat-card">
+              <div class="csc-val">5</div>
+              <div class="csc-label">Cooperativas ativas</div>
+            </div>
+            <div class="coop-stat-card">
+              <div class="csc-val">48</div>
+              <div class="csc-label">Cooperados incluídos</div>
+            </div>
+            <div class="coop-stat-card">
+              <div class="csc-val">R$ 28k</div>
+              <div class="csc-label">Renda gerada/mês</div>
+            </div>
+            <div class="coop-stat-card">
+              <div class="csc-val">2.1 t</div>
+              <div class="csc-label">Capacidade mensal</div>
+            </div>
+            <div class="coop-list-section">
+              <div class="partners-header">Cooperativas Parceiras</div>
+              <div id="cooperativasList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ ACADEMIA ═══ -->
+    <section id="academia" class="section section-academia">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">ACADEMIA ECOLOOP</div>
+          <h2 class="section-title">Aprenda. Pratique. Transforme.</h2>
+          <p class="section-sub">Cursos gratuitos com certificado digital para
+            toda a comunidade.</p>
+        </div>
+        <div class="courses-grid">
+          <div class="course-card" onclick="openCourse('artesanato')">
+            <div class="course-img artesanato">🎨</div>
+            <div class="course-body">
+              <div class="course-tag">Iniciante</div>
+              <h4 class="course-title">Artesanato Sustentável</h4>
+              <p class="course-desc">Crie produtos incríveis com materiais
+                reciclados e venda na sua comunidade.</p>
+              <div class="course-footer">
+                <div class="course-progress">
+                  <div class="cp-bar"><div class="cp-fill"
+                      style="width:65%"></div></div>
+                  <span>65%</span>
+                </div>
+                <div class="course-badge">🏅 Certificado</div>
+              </div>
+            </div>
+          </div>
+          <div class="course-card" onclick="openCourse('reciclagem')">
+            <div class="course-img reciclagem">♻️</div>
+            <div class="course-body">
+              <div class="course-tag">Fundamental</div>
+              <h4 class="course-title">Introdução à Reciclagem</h4>
+              <p class="course-desc">Entenda como funciona o processo de
+                reciclagem e como separar corretamente.</p>
+              <div class="course-footer">
+                <div class="course-progress">
+                  <div class="cp-bar"><div class="cp-fill"
+                      style="width:100%"></div></div>
+                  <span>100%</span>
+                </div>
+                <div class="course-badge">✅ Concluído</div>
+              </div>
+            </div>
+          </div>
+          <div class="course-card" onclick="openCourse('consumo')">
+            <div class="course-img consumo">🛒</div>
+            <div class="course-body">
+              <div class="course-tag">Intermediário</div>
+              <h4 class="course-title">Consumo Consciente</h4>
+              <p class="course-desc">Reduza seu impacto ambiental com hábitos
+                simples no dia a dia.</p>
+              <div class="course-footer">
+                <div class="course-progress">
+                  <div class="cp-bar"><div class="cp-fill"
+                      style="width:30%"></div></div>
+                  <span>30%</span>
+                </div>
+                <div class="course-badge">📖 Em progresso</div>
+              </div>
+            </div>
+          </div>
+          <div class="course-card" onclick="openCourse('ambiental')">
+            <div class="course-img ambiental">🌳</div>
+            <div class="course-body">
+              <div class="course-tag">Avançado</div>
+              <h4 class="course-title">Educação Ambiental</h4>
+              <p class="course-desc">Torne-se um multiplicador ambiental na sua
+                escola e comunidade.</p>
+              <div class="course-footer">
+                <div class="course-progress">
+                  <div class="cp-bar"><div class="cp-fill"
+                      style="width:0%"></div></div>
+                  <span>0%</span>
+                </div>
+                <div class="course-badge">🔒 Bloqueado</div>
+              </div>
+            </div>
+          </div>
+          <div class="course-card" onclick="openCourse('certificados')">
+            <div class="course-img certificados">🎓</div>
+            <div class="course-body">
+              <div class="course-tag">Certificação</div>
+              <h4 class="course-title">Certificados Digitais</h4>
+              <p class="course-desc">Obtenha certificados reconhecidos e
+                valorize seu currículo.</p>
+              <div class="course-footer">
+                <div class="course-progress">
+                  <div class="cp-bar"><div class="cp-fill"
+                      style="width:50%"></div></div>
+                  <span>50%</span>
+                </div>
+                <div class="course-badge">🏅 Certificado</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ APP ═══ -->
+    <section id="app" class="section section-app">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">APLICATIVO ECOLOOP</div>
+          <h2 class="section-title">Acesso Principal da Comunidade</h2>
+          <p class="section-sub">O app conecta, incentiva e recompensa.
+            Descarte, acumule EcoCoins e troque por benefícios.</p>
+        </div>
+        <div class="app-layout">
+          <div class="app-features">
+            <div class="app-feature-grid">
+              <div class="app-feat-item">
+                <div class="afi-icon">👤</div>
+                <div class="afi-title">Minha Conta</div>
+                <div class="afi-desc">Acompanhe seu impacto e saldo de
+                  EcoCoins.</div>
+              </div>
+              <div class="app-feat-item">
+                <div class="afi-icon">🗑️</div>
+                <div class="afi-title">Descartar</div>
+                <div class="afi-desc">Encontre o coletor mais próximo.</div>
+              </div>
+              <div class="app-feat-item">
+                <div class="afi-icon">🪙</div>
+                <div class="afi-title">EcoCoins</div>
+                <div class="afi-desc">Ganhe moedas a cada descarte.</div>
+              </div>
+              <div class="app-feat-item">
+                <div class="afi-icon">🎁</div>
+                <div class="afi-title">Trocar Recompensas</div>
+                <div class="afi-desc">Troque EcoCoins por benefícios.</div>
+              </div>
+              <div class="app-feat-item">
+                <div class="afi-icon">🏆</div>
+                <div class="afi-title">Ranking</div>
+                <div class="afi-desc">Veja seu ranking na comunidade.</div>
+              </div>
+              <div class="app-feat-item">
+                <div class="afi-icon">🌿</div>
+                <div class="afi-title">Impacto</div>
+                <div class="afi-desc">Veja o impacto que você gerou.</div>
+              </div>
+              <div class="app-feat-item">
+                <div class="afi-icon">🔔</div>
+                <div class="afi-title">Notificações</div>
+                <div class="afi-desc">Fique por dentro de campanhas.</div>
+              </div>
+              <div class="app-feat-item">
+                <div class="afi-icon">🗺️</div>
+                <div class="afi-title">Mapa</div>
+                <div class="afi-desc">Coletores e EcoPontos próximos.</div>
+              </div>
+              <div class="app-feat-item">
+                <div class="afi-icon">📜</div>
+                <div class="afi-title">Histórico</div>
+                <div class="afi-desc">Todos seus descartes registrados.</div>
+              </div>
+            </div>
+            <div class="app-store-row">
+              <a href="#" class="store-btn">
+                <span class="store-logo">▶</span>
+                <div><div class="store-small">Disponível no</div><div
+                    class="store-big">Google Play</div></div>
+              </a>
+              <a href="#" class="store-btn">
+                <span class="store-logo">🍎</span>
+                <div><div class="store-small">Baixar na</div><div
+                    class="store-big">App Store</div></div>
+              </a>
+            </div>
+          </div>
+          <!-- App mockup -->
+          <div class="app-mockup-wrap">
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <div class="app-screen">
+                  <div class="app-top-bar">
+                    <span class="app-greeting">Olá, Marcos! 👋</span>
+                    <div class="app-notif-dot"></div>
+                  </div>
+                  <div class="app-coin-card">
+                    <div class="acc-label">Seu saldo</div>
+                    <div class="acc-val">1.250 <span
+                        class="acc-unit">EcoCoins</span></div>
+                    <div class="acc-sub">+50 hoje • Nível Ouro 🥇</div>
+                  </div>
+                  <div class="app-action-row">
+                    <div
+                      class="app-action"><span>🗑️</span><span>Descartar</span></div>
+                    <div
+                      class="app-action"><span>🎁</span><span>Trocar</span></div>
+                    <div
+                      class="app-action"><span>🗺️</span><span>Mapa</span></div>
+                    <div
+                      class="app-action"><span>📊</span><span>Impacto</span></div>
+                  </div>
+                  <div class="app-ranking-mini">
+                    <div class="arm-title">🏆 Top Usuários</div>
+                    <div class="arm-item"><span
+                        class="arm-pos">1°</span><span>Ana Clara</span><span
+                        class="arm-coins green">1.250</span></div>
+                    <div class="arm-item"><span
+                        class="arm-pos">2°</span><span>João Pedro</span><span
+                        class="arm-coins green">980</span></div>
+                    <div class="arm-item highlight"><span
+                        class="arm-pos">3°</span><span>Maria Eduardo</span><span
+                        class="arm-coins green">860</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- EcoCoins Wallet -->
+        <div class="ecocoins-section">
+          <div class="section-header">
+            <div class="section-badge">SISTEMA ECOCOINS</div>
+            <h3 class="section-title sm">Carteira Virtual</h3>
+          </div>
+          <div class="wallet-grid">
+            <div class="wallet-card">
+              <div class="wallet-balance">
+                <div class="wb-label">Saldo Total</div>
+                <div class="wb-val">1.250 <span>EcoCoins</span></div>
+              </div>
+              <div class="wallet-history">
+                <div class="wh-title">Histórico Recente</div>
+                <div class="wh-item positive">
+                  <span>♻ Descarte PET</span>
+                  <span class="wh-coins">+50</span>
+                </div>
+                <div class="wh-item positive">
+                  <span>♻ Descarte Papel</span>
+                  <span class="wh-coins">+30</span>
+                </div>
+                <div class="wh-item negative">
+                  <span>🎁 Vale Desconto</span>
+                  <span class="wh-coins">-100</span>
+                </div>
+                <div class="wh-item positive">
+                  <span>♻ Artesanato Sustentável</span>
+                  <span class="wh-coins">+20</span>
+                </div>
+              </div>
+            </div>
+            <div class="wallet-rewards">
+              <div class="wr-title">Troque EcoCoins</div>
+              <div class="reward-item">
+                <div class="ri-icon">🛒</div>
+                <div class="ri-info"><div class="ri-name">Vale Desconto —
+                    R$10</div><div class="ri-cost">100 EcoCoins</div></div>
+                <button class="ri-btn">Trocar</button>
+              </div>
+              <div class="reward-item">
+                <div class="ri-icon">🌳</div>
+                <div class="ri-info"><div class="ri-name">Plantar 1
+                    Árvore</div><div class="ri-cost">200 EcoCoins</div></div>
+                <button class="ri-btn">Trocar</button>
+              </div>
+              <div class="reward-item">
+                <div class="ri-icon">🎓</div>
+                <div class="ri-info"><div class="ri-name">Curso
+                    Premium</div><div class="ri-cost">300 EcoCoins</div></div>
+                <button class="ri-btn">Trocar</button>
+              </div>
+            </div>
+            <div class="wallet-ranking">
+              <div class="wr-title">Ranking da Plataforma</div>
+              <div class="rank-item">
+                <span class="rank-pos gold">1°</span>
+                <span class="rank-name">Ana Clara</span>
+                <span class="rank-score">1.250 EC</span>
+              </div>
+              <div class="rank-item">
+                <span class="rank-pos silver">2°</span>
+                <span class="rank-name">João Pedro</span>
+                <span class="rank-score">980 EC</span>
+              </div>
+              <div class="rank-item">
+                <span class="rank-pos bronze">3°</span>
+                <span class="rank-name">Maria Eduardo</span>
+                <span class="rank-score">860 EC</span>
+              </div>
+              <div class="rank-item">
+                <span class="rank-pos">4°</span>
+                <span class="rank-name">Carlos Lima</span>
+                <span class="rank-score">745 EC</span>
+              </div>
+              <div class="rank-item">
+                <span class="rank-pos">5°</span>
+                <span class="rank-name">Fernanda S.</span>
+                <span class="rank-score">690 EC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ CONTATO ═══ -->
+    <section id="contato" class="section section-contato">
+      <div class="container">
+        <div class="contato-grid">
+          <div class="contato-info">
+            <div class="section-badge">FALE CONOSCO</div>
+            <h2 class="section-title">Vamos conversar?</h2>
+            <p class="section-sub">Dúvidas, parcerias, sugestões ou ideias?
+              Estamos prontos para ouvir você!</p>
+            <div class="contact-details">
+              <div class="cd-item">📞 (67) 99999-8999</div>
+              <div class="cd-item">✉️ contato@ecoloop.com.br</div>
+              <div class="cd-item">📸 @ecoloop.oficial</div>
+            </div>
+            <div class="social-row">
+              <a href="#" class="social-btn">in</a>
+              <a href="#" class="social-btn">f</a>
+              <a href="#" class="social-btn">▶</a>
+              <a href="#" class="social-btn">ig</a>
+            </div>
+            <div class="partners-section">
+              <div class="partners-header">Nossos Parceiros</div>
+              <div class="partner-logos">
+                <div class="plogo">SEBRAE</div>
+                <div class="plogo">♻</div>
+                <div class="plogo">🏢</div>
+              </div>
+            </div>
+          </div>
+          <div class="contato-form">
+            <div class="form-card">
+              <h3 class="form-title">Enviar mensagem</h3>
+              <div class="form-group">
+                <input class="form-input" type="text" placeholder="Nome"
+                  id="contactName" />
+              </div>
+              <div class="form-row-2">
+                <input class="form-input" type="email" placeholder="E-mail"
+                  id="contactEmail" />
+                <input class="form-input" type="tel" placeholder="Telefone"
+                  id="contactPhone" />
+              </div>
+              <textarea class="form-input textarea" placeholder="Mensagem"
+                id="contactMsg" rows="5"></textarea>
+              <button class="btn-primary full" onclick="sendContact()">✉ Enviar
+                mensagem</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ ADMIN ═══ -->
+    <div class="admin-overlay" id="adminOverlay">
+      <div class="admin-panel">
+        <div class="admin-header">
+          <div class="admin-logo"><span class="logo-eco">eco</span><span
+              class="logo-loop">LOOP</span></div>
+          <div class="admin-title-block">
+            <span class="section-badge">PAINEL ADMINISTRATIVO</span>
+            <h3>Centro de Controle</h3>
+          </div>
+          <button class="admin-close" id="adminClose">✕</button>
+        </div>
+        <div class="admin-body">
+          <div class="admin-sidebar">
+            <button class="admin-menu-item active"
+              data-target="adminUsuarios">👥 Usuários</button>
+            <button class="admin-menu-item" data-target="adminEscolas">🏫
+              Escolas</button>
+            <button class="admin-menu-item" data-target="adminEmpresas">🏢
+              Empresas</button>
+            <button class="admin-menu-item" data-target="adminCoops">🤝
+              Cooperativas</button>
+            <button class="admin-menu-item" data-target="adminMateriais">📦
+              Materiais</button>
+            <button class="admin-menu-item" data-target="adminEcoCoins">🪙
+              EcoCoins</button>
+          </div>
+          <div class="admin-content">
+            <div class="admin-toolbar">
+              <input class="admin-search" type="text"
+                placeholder="🔍 Pesquisar..." id="adminSearchInput"
+                oninput="adminSearch()" />
+              <button class="btn-primary sm" id="adminAddBtn"
+                onclick="openAddModal()">+ Adicionar</button>
+              <button class="btn-outline sm" onclick="adminExport()">⬇
+                Exportar</button>
+            </div>
+            <div id="adminUsuarios" class="admin-table-wrap active"></div>
+            <div id="adminEscolas" class="admin-table-wrap"></div>
+            <div id="adminEmpresas" class="admin-table-wrap"></div>
+            <div id="adminCoops" class="admin-table-wrap"></div>
+            <div id="adminMateriais" class="admin-table-wrap"></div>
+            <div id="adminEcoCoins" class="admin-table-wrap"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════ MODAL CADASTRO ═══ -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal-box" id="modalBox">
+        <button class="modal-close" id="modalClose">✕</button>
+        <div class="modal-header">
+          <div class="modal-logo"><span class="logo-eco">eco</span><span
+              class="logo-loop">LOOP</span></div>
+          <h3 class="modal-title">Criar Conta</h3>
+          <p class="modal-sub">Faça parte da maior plataforma ESG do Brasil.</p>
+        </div>
+        <div class="modal-type-tabs">
+          <button class="modal-tab active" data-type="usuario">👤
+            Usuário</button>
+          <button class="modal-tab" data-type="escola">🏫 Escola</button>
+          <button class="modal-tab" data-type="empresa">🏢 Empresa</button>
+          <button class="modal-tab" data-type="cooperativa">🤝
+            Cooperativa</button>
+        </div>
+        <!-- FORM USUARIO -->
+        <div class="modal-form active" id="form-usuario">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Nome Completo</label>
+              <input class="form-input" type="text" id="u_nome"
+                placeholder="Seu nome completo" />
+            </div>
+            <div class="form-group">
+              <label>CPF</label>
+              <input class="form-input" type="text" id="u_cpf"
+                placeholder="000.000.000-00" />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>E-mail</label>
+              <input class="form-input" type="email" id="u_email"
+                placeholder="seu@email.com" />
+            </div>
+            <div class="form-group">
+              <label>Telefone</label>
+              <input class="form-input" type="tel" id="u_telefone"
+                placeholder="(00) 00000-0000" />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Cidade</label>
+              <input class="form-input" type="text" id="u_cidade"
+                placeholder="Sua cidade" />
+            </div>
+            <div class="form-group">
+              <label>Estado</label>
+              <select class="form-input" id="u_estado">
+                <option value>Selecione</option>
+                <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option>
+                <option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option>
+                <option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option>
+                <option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+                <option>RS</option><option>RO</option><option>RR</option><option>SC</option><option
+                  selected>SP</option>
+                <option>SE</option><option>TO</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Senha</label>
+              <input class="form-input" type="password" id="u_senha"
+                placeholder="Mínimo 8 caracteres" />
+            </div>
+            <div class="form-group">
+              <label>Confirmar Senha</label>
+              <input class="form-input" type="password" id="u_senha2"
+                placeholder="Repita a senha" />
+            </div>
+          </div>
+          <button class="btn-primary full" onclick="cadastrar('usuario')">✓
+            Criar Conta</button>
+        </div>
+        <!-- FORM ESCOLA -->
+        <div class="modal-form" id="form-escola">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Nome da Escola</label>
+              <input class="form-input" type="text" id="e_nome"
+                placeholder="Nome da escola" />
+            </div>
+            <div class="form-group">
+              <label>Tipo</label>
+              <select class="form-input" id="e_tipo">
+                <option>Municipal</option>
+                <option>Estadual</option>
+                <option>Particular</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Responsável</label>
+              <input class="form-input" type="text" id="e_resp"
+                placeholder="Nome do responsável" />
+            </div>
+            <div class="form-group">
+              <label>E-mail</label>
+              <input class="form-input" type="email" id="e_email"
+                placeholder="escola@email.com" />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Telefone</label>
+              <input class="form-input" type="tel" id="e_tel"
+                placeholder="(00) 00000-0000" />
+            </div>
+            <div class="form-group">
+              <label>Quantidade de Alunos</label>
+              <input class="form-input" type="number" id="e_alunos"
+                placeholder="Ex: 350" />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Cidade</label>
+              <input class="form-input" type="text" id="e_cidade"
+                placeholder="Cidade" />
+            </div>
+            <div class="form-group">
+              <label>Estado</label>
+              <select class="form-input" id="e_estado">
+                <option>MS</option><option>SP</option><option>RJ</option><option>MG</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Meta ESG</label>
+            <input class="form-input" type="text" id="e_meta"
+              placeholder="Ex: Reciclar 500kg/mês" />
+          </div>
+          <button class="btn-primary full" onclick="cadastrar('escola')">✓
+            Cadastrar Escola</button>
+        </div>
+        <!-- FORM EMPRESA -->
+        <div class="modal-form" id="form-empresa">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Razão Social</label>
+              <input class="form-input" type="text" id="emp_razao"
+                placeholder="Razão Social" />
+            </div>
+            <div class="form-group">
+              <label>Nome Fantasia</label>
+              <input class="form-input" type="text" id="emp_fantasia"
+                placeholder="Nome Fantasia" />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>CNPJ</label>
+              <input class="form-input" type="text" id="emp_cnpj"
+                placeholder="00.000.000/0000-00" />
+            </div>
+            <div class="form-group">
+              <label>Setor</label>
+              <select class="form-input" id="emp_setor">
+                <option>Indústria</option><option>Comércio</option><option>Serviços</option>
+                <option>Agronegócio</option><option>Tecnologia</option><option>Saúde</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Responsável</label>
+              <input class="form-input" type="text" id="emp_resp"
+                placeholder="Nome do responsável" />
+            </div>
+            <div class="form-group">
+              <label>E-mail</label>
+              <input class="form-input" type="email" id="emp_email"
+                placeholder="empresa@email.com" />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Telefone</label>
+              <input class="form-input" type="tel" id="emp_tel"
+                placeholder="(00) 00000-0000" />
+            </div>
+            <div class="form-group">
+              <label>Cidade</label>
+              <input class="form-input" type="text" id="emp_cidade"
+                placeholder="Cidade" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Meta ESG</label>
+            <input class="form-input" type="text" id="emp_meta"
+              placeholder="Ex: Reduzir 20% de resíduos em 2024" />
+          </div>
+          <button class="btn-primary full" onclick="cadastrar('empresa')">✓
+            Cadastrar Empresa</button>
+        </div>
+        <!-- FORM COOPERATIVA -->
+        <div class="modal-form" id="form-cooperativa">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Nome da Cooperativa</label>
+              <input class="form-input" type="text" id="coop_nome"
+                placeholder="Nome da cooperativa" />
+            </div>
+            <div class="form-group">
+              <label>Responsável</label>
+              <input class="form-input" type="text" id="coop_resp"
+                placeholder="Nome do responsável" />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>E-mail</label>
+              <input class="form-input" type="email" id="coop_email"
+                placeholder="cooperativa@email.com" />
+            </div>
+            <div class="form-group">
+              <label>Telefone</label>
+              <input class="form-input" type="tel" id="coop_tel"
+                placeholder="(00) 00000-0000" />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Cidade</label>
+              <input class="form-input" type="text" id="coop_cidade"
+                placeholder="Cidade" />
+            </div>
+            <div class="form-group">
+              <label>Estado</label>
+              <select class="form-input" id="coop_estado">
+                <option>MS</option><option>SP</option><option>RJ</option><option>MG</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Quantidade de Cooperados</label>
+              <input class="form-input" type="number" id="coop_cooperados"
+                placeholder="Ex: 25" />
+            </div>
+            <div class="form-group">
+              <label>Capacidade de Coleta (kg/mês)</label>
+              <input class="form-input" type="number" id="coop_capacidade"
+                placeholder="Ex: 1500" />
+            </div>
+          </div>
+          <button class="btn-primary full" onclick="cadastrar('cooperativa')">✓
+            Cadastrar Cooperativa</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════ LOGIN MODAL ═══ -->
+    <div class="modal-overlay" id="loginOverlay">
+      <div class="modal-box sm-modal">
+        <button class="modal-close" onclick="closeLogin()">✕</button>
+        <div class="modal-header">
+          <div class="modal-logo"><span class="logo-eco">eco</span><span
+              class="logo-loop">LOOP</span></div>
+          <h3 class="modal-title">Entrar na plataforma</h3>
+        </div>
+        <div class="form-group">
+          <label>E-mail</label>
+          <input class="form-input" type="email" id="loginEmail"
+            placeholder="seu@email.com" />
+        </div>
+        <div class="form-group">
+          <label>Senha</label>
+          <input class="form-input" type="password" id="loginPassword"
+            placeholder="Sua senha" />
+        </div>
+        <button class="btn-primary full" onclick="doLogin()">Entrar</button>
+        <p class="modal-link" onclick="closeLogin(); openModal();">Não tem
+          conta? <span>Cadastre-se</span></p>
+        <p class="modal-link admin-hint" onclick="openAdmin()">Acesso
+          Administrativo →</p>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════ TOAST ═══ -->
+    <div class="toast" id="toast"></div>
+
+    <!-- ═══════════════════════════════════════════ FOOTER ═══ -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-eco">eco</span><span class="logo-loop">LOOP</span>
+          <div class="footer-tagline">Transformando resíduos em futuro.</div>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#esg">ESG</a>
+          <a href="#mapa">Mapa</a>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#academia">Academia</a>
+        </div>
+        <div class="footer-copy">© 2024 ECOLOOP — Plataforma ESG Corporativa.
+          Todos os direitos reservados.</div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
